@@ -30,7 +30,19 @@ I teach and build software at **Nha Trang University**, bridging academic resear
 
 ### Selected publications & open source
 
-#### 1. Optimising retrieval in RAG systems via active context injection and semi-structured data flattening `(2026)`
+#### 1. Enhancing Vietnamese LLM-RAG systems via natural language flattening and active context injection `(Dec 2026)`
+*Nâng cao hiệu quả mô hình ngôn ngữ lớn kết hợp RAG cho tiếng Việt sử dụng kỹ thuật làm phẳng ngôn ngữ tự nhiên và bơm ngữ cảnh chủ động*
+
+> A document-preparation pipeline for Vietnamese RAG tackling broken relationships in table-heavy documents, applied to Nha Trang University's admission chatbot (13 documents, 2,703 chunks). Combines **Natural Language Flattening (NLF)** with **Active Context Injection (ACI)**, boosting **Context Recall from 0.375 to 1.000** and **Answer Correctness from 0.452 to 0.692** under RAGAS evaluation.
+
+`AnythingLLM` · `Docker` · `Gemini Embedding` · `Llama-3.1-8B` · `RAGAS`
+
+<!-- [![Code](https://img.shields.io/badge/Code-GitHub-181717?style=flat-square&logo=github)](GITHUB_LINK) -->
+[![Paper](https://img.shields.io/badge/Paper-DOI-B31B1B?style=flat-square&logo=doi&logoColor=white)](https://doi.org/10.34238/tnu-jst.17167)
+
+<br>
+
+#### 2. Optimising retrieval in RAG systems via active context injection and semi-structured data flattening `(May 2026)`
 *Tối ưu hóa truy xuất trong hệ thống RAG thông qua kỹ thuật bổ sung ngữ cảnh chủ động và làm phẳng dữ liệu bán cấu trúc*
 
 > A data-representation layer for RAG tackling context loss in semi-structured JSON. Combines **Natural Language Flattening (NLF)** with **Active Context Injection (ACI)**, achieving **85.56% Context Precision** under RAGAS evaluation.
@@ -42,7 +54,7 @@ I teach and build software at **Nha Trang University**, bridging academic resear
 
 <br>
 
-#### 2. A car recommendation system combining content-based filtering and large language models `(2025)`
+#### 3. A car recommendation system combining content-based filtering and large language models `(2025)`
 *Hệ thống gợi ý xe ô tô kết hợp nội dung và mô hình ngôn ngữ lớn*
 
 > A hybrid content-based recommender built on 897-dimensional feature vectors (structured metadata + 768-D text embeddings), paired with Google Gemini for natural-language explanations (XAI).
