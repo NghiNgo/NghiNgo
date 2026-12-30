@@ -30,12 +30,12 @@ I teach and build software at **Nha Trang University**, bridging academic resear
 
 ### Selected publications & open source
 
-#### 1. Enhancing Vietnamese LLM-RAG systems via natural language flattening and active context injection `(Dec 2026)`
+#### 1. Improving Vietnamese retrieval-augmented generation for large language models using natural language flattening and active context injection `(Dec 2026)`
 *Nâng cao hiệu quả mô hình ngôn ngữ lớn kết hợp RAG cho tiếng Việt sử dụng kỹ thuật làm phẳng ngôn ngữ tự nhiên và bơm ngữ cảnh chủ động*
 
-> A document-preparation pipeline for Vietnamese RAG tackling broken relationships in table-heavy documents, applied to Nha Trang University's admission chatbot (13 documents, 2,703 chunks). Combines **Natural Language Flattening (NLF)** with **Active Context Injection (ACI)**, boosting **Context Recall from 0.375 to 1.000** and **Answer Correctness from 0.452 to 0.692** under RAGAS evaluation.
+> A deterministic document-preparation pipeline (4,279 LOC generating 13 docs / 2,703 self-contained chunks) for Nha Trang University's admission chatbot, tackling broken table relationships in Vietnamese RAG. Combines **Natural Language Flattening (NLF)** with **Active Context Injection (ACI)**, raising **Context Recall (0.375 → 1.000)**, **Context Precision (0.325 → 0.817)**, and **Answer Correctness (0.452 → 0.692)** under noise-calibrated RAGAS evaluation.
 
-`AnythingLLM` · `Docker` · `Gemini Embedding` · `Llama-3.1-8B` · `RAGAS`
+`Python` · `AnythingLLM` · `BGE-M3` · `Llama-3.1-8B` · `pgvector` · `RAGAS`
 
 <!-- [![Code](https://img.shields.io/badge/Code-GitHub-181717?style=flat-square&logo=github)](GITHUB_LINK) -->
 [![Paper](https://img.shields.io/badge/Paper-DOI-B31B1B?style=flat-square&logo=doi&logoColor=white)](https://doi.org/10.34238/tnu-jst.17167)
