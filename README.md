@@ -30,7 +30,7 @@ I teach and build software at **Nha Trang University**, bridging academic resear
 
 ### Selected publications & open source
 
-#### 1. Improving Vietnamese retrieval-augmented generation for large language models using natural language flattening and active context injection `(Dec 2026)`
+#### 1. Improving Vietnamese retrieval-augmented generation for large language models using natural language flattening and active context injection `(Dec 2026 · TNU JST 231(15), pp. 184–195)`
 *Nâng cao hiệu quả mô hình ngôn ngữ lớn kết hợp RAG cho tiếng Việt sử dụng kỹ thuật làm phẳng ngôn ngữ tự nhiên và bơm ngữ cảnh chủ động*
 
 > A deterministic document-preparation pipeline (4,279 LOC generating 13 docs / 2,703 self-contained chunks) for Nha Trang University's admission chatbot, tackling broken table relationships in Vietnamese RAG. Combines **Natural Language Flattening (NLF)** with **Active Context Injection (ACI)**, raising **Context Recall (0.375 → 1.000)**, **Context Precision (0.325 → 0.817)**, and **Answer Correctness (0.452 → 0.692)** under noise-calibrated RAGAS evaluation.
@@ -38,11 +38,11 @@ I teach and build software at **Nha Trang University**, bridging academic resear
 `Python` · `AnythingLLM` · `BGE-M3` · `Llama-3.1-8B` · `pgvector` · `RAGAS`
 
 <!-- [![Code](https://img.shields.io/badge/Code-GitHub-181717?style=flat-square&logo=github)](GITHUB_LINK) -->
-[![Paper](https://img.shields.io/badge/Paper-DOI-B31B1B?style=flat-square&logo=doi&logoColor=white)](https://doi.org/10.34238/tnu-jst.17167)
+[![Paper](https://img.shields.io/badge/Paper-TNU_JST-B31B1B?style=flat-square&logo=doi&logoColor=white)](https://doi.org/10.34238/tnu-jst.17167)
 
 <br>
 
-#### 2. Optimising retrieval in RAG systems via active context injection and semi-structured data flattening `(May 2026)`
+#### 2. Optimizing retrieval in RAG systems via proactive contextual enrichment and semi-structured data flattening `(May 2026 · ICT 2026, pp. 351–356)`
 *Tối ưu hóa truy xuất trong hệ thống RAG thông qua kỹ thuật bổ sung ngữ cảnh chủ động và làm phẳng dữ liệu bán cấu trúc*
 
 > A data-representation layer for RAG tackling context loss in semi-structured JSON. Combines **Natural Language Flattening (NLF)** with **Active Context Injection (ACI)**, achieving **85.56% Context Precision** under RAGAS evaluation.
@@ -50,19 +50,18 @@ I teach and build software at **Nha Trang University**, bridging academic resear
 `AnythingLLM` · `Docker` · `Gemini Embedding` · `Llama-3.1-8B` · `RAGAS`
 
 [![Code](https://img.shields.io/badge/Code-GitHub-181717?style=flat-square&logo=github)](https://github.com/NghiNgo/RAG-Context-Injection)
-<!-- [![Paper](https://img.shields.io/badge/Paper-DOI-B31B1B?style=flat-square&logo=doi&logoColor=white)](DOI_LINK) -->
+<!-- [![Paper](https://img.shields.io/badge/Paper-ICT_2026-B31B1B?style=flat-square&logo=doi&logoColor=white)](DOI_LINK) -->
 
 <br>
 
-#### 3. A car recommendation system combining content-based filtering and large language models `(2025)`
-*Hệ thống gợi ý xe ô tô kết hợp nội dung và mô hình ngôn ngữ lớn*
+<details>
+<summary><b>More publications (1)</b></summary>
 
-> A hybrid content-based recommender built on 897-dimensional feature vectors (structured metadata + 768-D text embeddings), paired with Google Gemini for natural-language explanations (XAI).
+| Year | Title | Venue | Links |
+| :---: | :--- | :--- | :--- |
+| 2025 | A car recommendation system combining content-based filtering and large language models | — | [Code](https://github.com/NghiNgo/CBF-XAI) |
 
-`Python` · `FastAPI` · `PostgreSQL` · `pgvector (HNSW)` · `Gemini`
-
-[![Code](https://img.shields.io/badge/Code-GitHub-181717?style=flat-square&logo=github)](https://github.com/NghiNgo/CBF-XAI)
-<!-- [![Paper](https://img.shields.io/badge/Paper-DOI-B31B1B?style=flat-square&logo=doi&logoColor=white)](DOI_LINK) -->
+</details>
 
 ---
 
