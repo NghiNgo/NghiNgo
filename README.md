@@ -22,9 +22,9 @@ I teach and build software at **Nha Trang University**, bridging academic resear
 
 | Pillar | Focus |
 |---|---|
-| **Research** | Large Language Models, RAG optimisation, active context injection, semi-structured data flattening, explainable recommendation (XAI) |
-| **Teaching** | Software Testing · Object-Oriented Programming (C#) · Digital Skills · Student thesis & project supervision |
-| **Engineering** | Database systems (`PostgreSQL` + `pgvector`), containerised deployment, web architecture, scientific writing (`LaTeX` / `Beamer`) |
+| **Research** | Large Language Models, Vietnamese RAG optimisation, tabular & semi-structured data flattening, active context injection, RAG evaluation, explainable recommendation (XAI) |
+| **Teaching** | Large Language Models · Decision Support Systems · Web Design · Software Testing · OOP · Digital Skills · Thesis supervision |
+| **Engineering** | RAG & automated data pipelines (`Python`), database systems (`PostgreSQL` + `pgvector`), containerised deployment, web architecture, scientific writing (`LaTeX` / `Beamer`) |
 
 ---
 
